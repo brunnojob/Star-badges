@@ -1,23 +1,23 @@
 1
 00:00:00,000 --> 00:00:04,000
-Conecte duas contas para configurar as automações.
+Connect two accounts to set up automation.
 
 2
 00:00:04,000 --> 00:00:08,000
-Compare os requisitos de cada conquista.
+Compare the requirements for each achievement.
 
 3
 00:00:08,000 --> 00:00:12,000
-Veja quantas estrelas faltam para o próximo nível.
+Check how many stars you need for the next level.
 
 4
 00:00:12,000 --> 00:00:16,000
-Escolha as datas e o total de commits.
+Choose a date range and a commit count.
 
 5
 00:00:16,000 --> 00:00:20,000
-Gere uma prévia antes de publicar.
+Preview the distribution before you publish.
 
 6
 00:00:20,000 --> 00:00:24,000
-A publicação cria commits sintéticos no seu repositório.
+Publishing adds synthetic commits to your repository.

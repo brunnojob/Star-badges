@@ -1,39 +1,39 @@
 1
 00:00:00,000 --> 00:00:06,000
-Starstruck Automation • Criação da conta no GitHub
+Starstruck Automation begins with GitHub signup.
 
 2
 00:00:06,000 --> 00:00:12,000
-O GitHub envia um código de confirmação por e-mail.
+GitHub sends a verification code by email.
 
 3
 00:00:12,000 --> 00:00:17,000
-Após a verificação, a conta acessa o painel.
+Verification opens the account dashboard.
 
 4
 00:00:17,000 --> 00:00:24,000
-A demonstração cria um repositório de exemplo.
+The demo creates a sample repository.
 
 5
 00:00:24,000 --> 00:00:29,000
-O novo projeto aparece na conta.
+The project now appears in the account.
 
 6
 00:00:29,000 --> 00:00:35,000
-A busca localiza o perfil de destino.
+Search for the profile that owns the target project.
 
 7
 00:00:35,000 --> 00:00:41,000
-Na aba Repositories, veja os projetos do perfil.
+Open Repositories to browse the projects.
 
 8
 00:00:41,000 --> 00:00:46,000
-A automação seleciona o repositório de destino.
+The tool selects the target repository.
 
 9
 00:00:46,000 --> 00:00:51,000
-Star adiciona uma estrela ao projeto.
+The Star action adds one star to the project.
 
 10
 00:00:51,000 --> 00:00:57,333
-O GitHub avalia as estrelas recebidas para conceder Starstruck.
+GitHub awards Starstruck based on stars received.

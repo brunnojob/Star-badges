@@ -1,17 +1,17 @@
 const tracks = [
   {
     id: 'github', title: 'Starstruck Automation',
-    description: 'Veja como a ferramenta localiza um projeto e adiciona uma estrela. Qualquer valor no GitHub Sponsors libera automaticamente esta e outras ferramentas que criei.',
-    action: 'Apoiar no Sponsors', url: 'https://github.com/sponsors/brunnojob',
-    more: 'Ver no YouTube', link: 'https://youtu.be/HO9yWUpa81U?si=8dmF1e_5L-iOmQgF',
-    chapters: [[0,'Verificar a conta'],[17,'Criar o projeto'],[29,'Buscar o perfil'],[45,'Adicionar estrela'],[51,'Conferir conquistas']]
+    description: 'Follow the tool as it finds a project and stars it. Sponsor me at any amount to automatically unlock this and other tools I built.',
+    action: 'Sponsor me', url: 'https://github.com/sponsors/brunnojob',
+    more: 'Watch on YouTube', link: 'https://youtu.be/HO9yWUpa81U?si=8dmF1e_5L-iOmQgF',
+    chapters: [[0,'Verify the account'],[17,'Create a project'],[29,'Find the profile'],[45,'Star the repository'],[51,'Check achievements']]
   },
   {
     id: 'freebadges', title: 'Freebadges & Contributions',
-    description: 'Explore os critérios das conquistas e visualize um calendário de contribuições. Publicar o histórico cria commits sintéticos reais.',
-    action: 'Repositório GitHub', url: 'https://github.com/brunnojob/freebadges-contribution-',
-    more: 'Abrir app', link: 'https://brunnojob.github.io/freebadges-contribution-/',
-    chapters: [[0,'Conectar contas'],[4,'Comparar conquistas'],[8,'Ver progresso'],[12,'Configurar calendário'],[16,'Visualizar prévia'],[20,'Revisar publicação']]
+    description: 'Explore achievement requirements and preview a contribution calendar. Publishing creates synthetic commits in your repository.',
+    action: 'GitHub repository', url: 'https://github.com/brunnojob/freebadges-contribution-',
+    more: 'Open app', link: 'https://brunnojob.github.io/freebadges-contribution-/',
+    chapters: [[0,'Connect accounts'],[4,'Compare goals'],[8,'Track progress'],[12,'Choose dates'],[16,'Preview calendar'],[20,'Review changes']]
   }
 ]
 const video = document.querySelector('video')
@@ -64,7 +64,7 @@ async function selectTrack() {
   function highlight() {
     const index = track.chapters.filter(([start]) => start <= video.currentTime).length - 1
     Array.from(list.children).forEach((button,i) => button.setAttribute('aria-current', i === index))
-    document.querySelector('#progress').textContent = 'CAPÍTULO '+(index+1)+' / '+track.chapters.length
+    document.querySelector('#progress').textContent = 'CHAPTER '+(index+1)+' / '+track.chapters.length
   }
   video.ontimeupdate = highlight
   highlight()
