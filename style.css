@@ -1,0 +1,34 @@
+*{box-sizing:border-box}
+body{margin:auto;width:min(1100px,92%);background:#141421;color:#faf7ee;font:16px Arial,sans-serif}
+header,section,footer,nav{display:flex;align-items:center;justify-content:space-between}
+header{padding:21px 0;border-bottom:1px solid #373747}
+strong{font-size:22px;letter-spacing:-1px}
+span,em,small,a:hover{color:#ffda55}
+a{color:inherit;text-decoration:none;font-size:14px;font-weight:bold}
+section{padding:38px 0 28px;background:radial-gradient(#424153 1px,transparent 1px) right center/16px 16px;position:relative}
+section div{background:#141421;box-shadow:25px 0 25px #141421}
+svg{width:24%;margin-right:6%}
+h1{font-size:clamp(32px,6vw,74px);letter-spacing:-.06em;line-height:1;margin:14px 0 0}
+em{font-style:normal}
+small{font: bold 13px monospace;letter-spacing:1px}
+nav{justify-content:start;gap:10px;margin:14px 0 18px}
+button{cursor:pointer;color:inherit;font:bold 15px Arial;background:#262637;border:1px solid #414155;padding:14px 22px;border-radius:10px}
+button:hover{border-color:#c1afff}
+[aria-pressed=true]{background:#ffda55;color:#141421;border-color:#ffda55}
+article{display:grid;grid-template-columns:1.85fr 1fr;background:#202031;border:1px solid #39394f;border-radius:18px;padding:18px;gap:24px;margin-bottom:50px}
+video{width:100%;display:block;aspect-ratio:16/9;background:black;border-radius:10px}
+footer{padding:17px 6px 0;color:#cfbfff}
+aside{padding:10px 8px 0 0}
+h2{font-size:27px;letter-spacing:-1px;margin:14px 0 8px}
+p{color:#c7c6d6;line-height:1.5;margin:0 0 20px}
+#chapters button{display:flex;align-items:center;width:100%;gap:12px;margin:8px 0;text-align:left;padding:13px}
+[aria-current=true]{background:#393252;border-color:#b29aff}
+time{color:#cebcff;font:14px monospace;margin-left:auto}
+@media(max-width:800px){article{grid-template-columns:1fr;padding:12px}aside{padding:4px}button{padding:12px}svg{margin:0}small{font-size:11px}header a{font-size:12px}}
+article>div{min-width:0}
+footer{flex-wrap:wrap;gap:12px}
+@media(max-width:600px){
+  nav button{font-size:13px;padding:12px 8px}
+  section small{font-size:9px;letter-spacing:0}
+  video{position:sticky;top:0}
+}

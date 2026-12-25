@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Starstruck Automation • Criação da conta no GitHub
+
+2
+00:00:06,000 --> 00:00:12,000
+O GitHub envia um código de confirmação por e-mail.
+
+3
+00:00:12,000 --> 00:00:17,000
+Após a verificação, a conta acessa o painel.
+
+4
+00:00:17,000 --> 00:00:24,000
+A demonstração cria um repositório de exemplo.
+
+5
+00:00:24,000 --> 00:00:29,000
+O novo projeto aparece na conta.
+
+6
+00:00:29,000 --> 00:00:35,000
+A busca localiza o perfil de destino.
+
+7
+00:00:35,000 --> 00:00:41,000
+Na aba Repositories, veja os projetos do perfil.
+
+8
+00:00:41,000 --> 00:00:46,000
+A automação seleciona o repositório de destino.
+
+9
+00:00:46,000 --> 00:00:51,000
+Star adiciona uma estrela ao projeto.
+
+10
+00:00:51,000 --> 00:00:57,333
+O GitHub avalia as estrelas recebidas para conceder Starstruck.

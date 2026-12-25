@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,000
+Conecte duas contas para configurar as automações.
+
+2
+00:00:04,000 --> 00:00:08,000
+Compare os requisitos de cada conquista.
+
+3
+00:00:08,000 --> 00:00:12,000
+Veja quantas estrelas faltam para o próximo nível.
+
+4
+00:00:12,000 --> 00:00:16,000
+Escolha as datas e o total de commits.
+
+5
+00:00:16,000 --> 00:00:20,000
+Gere uma prévia antes de publicar.
+
+6
+00:00:20,000 --> 00:00:24,000
+A publicação cria commits sintéticos no seu repositório.
