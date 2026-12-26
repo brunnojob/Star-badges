@@ -37,6 +37,8 @@ The demo stops at the preview. Publishing from the [Freebadges app](https://brun
 
 I’m [Brunno Silveira](https://brunnojob.tech/), a senior full-stack developer in Rio de Janeiro. My background in industrial automation taught me to ask one question before running a tool. **What will it change?** These demos show which actions affect a repository and which stay in preview.
 
+**Topics** · [github-achievements](https://github.com/topics/github-achievements) · [starstruck](https://github.com/topics/starstruck) · [github-stars](https://github.com/topics/github-stars) · [contribution-graph](https://github.com/topics/contribution-graph) · [github-pages](https://github.com/topics/github-pages) · [interactive-guide](https://github.com/topics/interactive-guide)
+
 ## Run the guide locally
 
 Run `python3 -m http.server 8000` from the repository root and open `http://localhost:8000`. The guide plays local recordings without requesting credentials or changing your GitHub account.
