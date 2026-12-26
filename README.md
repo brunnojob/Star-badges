@@ -1,5 +1,18 @@
 # Star Badges ⭐
 
+## Quick start
+
+[Watch both demos online](https://brunnojob.github.io/Star-badges/) or run the guide locally with Git, Bash, sha256sum and Python 3.
+
+```bash
+git clone --depth 1 https://github.com/brunnojob/Star-badges.git &&
+cd Star-badges &&
+bash assemble-video.sh &&
+python3 -m http.server 8765 --bind 127.0.0.1
+```
+
+Open [http://127.0.0.1:8765](http://127.0.0.1:8765) in your browser. Press Ctrl+C in the terminal to stop the server.
+
 ## How to Star a Repository
 
 1. Open the GitHub repository.
@@ -32,9 +45,9 @@ No. The guide plays recordings. GitHub decides when to award Starstruck. The Fre
 </details>
 
 <details>
-<summary><strong>Run locally and view credits</strong></summary>
+<summary><strong>Local playback and credits</strong></summary>
 
-Run `bash assemble-video.sh` to restore the original Starstruck recording, then run `python3 -m http.server 8000` from the repository root and open `http://localhost:8000`. The guide plays local recordings without requesting credentials or changing your GitHub account.
+The setup script reassembles the Starstruck recording and verifies its checksum. The guide plays local recordings without requesting credentials or changing your GitHub account.
 
 The Freebadges walkthrough features the [original project](https://github.com/brunnojob/freebadges-contribution-) under its [MIT license](media/LICENSE-freebadges.txt).
 
