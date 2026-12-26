@@ -8,7 +8,7 @@ What changes on GitHub when you add a star or preview a contribution calendar? S
 | :--- | :--- |
 | [![Play the repository star demo with a rotating 3D star](media/github.gif)](https://brunnojob.github.io/Star-badges/#github) | [![Play the Freebadges demo with a 3D contribution chart](media/freebadges.gif)](https://brunnojob.github.io/Star-badges/#freebadges) |
 | Find a profile, choose a repository and watch its star count change. | Check achievement goals, select dates and preview the contribution grid before publishing. |
-| [MP4](media/github.mp4) · [Subtitles](media/github.srt) · [YouTube](https://youtu.be/HO9yWUpa81U?si=8dmF1e_5L-iOmQgF) | [MP4](media/freebadges.mp4) · [Subtitles](media/freebadges.srt) · [Source](https://github.com/brunnojob/freebadges-contribution-) |
+| [MP4](https://brunnojob.github.io/Star-badges/media/github.mp4) · [Subtitles](media/github.srt) · [YouTube](https://youtu.be/HO9yWUpa81U?si=8dmF1e_5L-iOmQgF) | [MP4](media/freebadges.mp4) · [Subtitles](media/freebadges.srt) · [Source](https://github.com/brunnojob/freebadges-contribution-) |
 
 <details>
 <summary><strong>Jump to a moment in the recordings</strong></summary>
@@ -28,7 +28,7 @@ No. The guide plays recordings. GitHub decides when to award Starstruck. The Fre
 <details>
 <summary><strong>Run locally and view credits</strong></summary>
 
-Run `python3 -m http.server 8000` from the repository root and open `http://localhost:8000`. The guide plays local recordings without requesting credentials or changing your GitHub account.
+Run `bash assemble-video.sh` to restore the original Starstruck recording, then run `python3 -m http.server 8000` from the repository root and open `http://localhost:8000`. The guide plays local recordings without requesting credentials or changing your GitHub account.
 
 The Freebadges walkthrough features the [original project](https://github.com/brunnojob/freebadges-contribution-) under its [MIT license](media/LICENSE-freebadges.txt).
 

@@ -22,7 +22,7 @@ const actionLink = document.querySelector('#action')
 // Servidores estáticos sem suporte a Range podem impedir saltos no MP4.
 async function source(track) {
   const path = 'media/'+track.id+'.mp4'
-  if (location.protocol === 'file:') return path
+  if (track.id === 'github' || location.protocol === 'file:') return path
   try {
     const response = await fetch(path)
     if (response.ok) return URL.createObjectURL(await response.blob())
@@ -38,7 +38,8 @@ async function selectTrack() {
   video.pause()
   const track = tracks.find(t => '#'+t.id === location.hash) || tracks[0]
   tabs.forEach((tab,i) => tab.setAttribute('aria-pressed', tracks[i] === track))
-  video.poster = 'media/'+track.id+'.jpg'
+  if (track.id === 'github') video.removeAttribute('poster')
+  else video.poster = 'media/freebadges.jpg'
   video.removeAttribute('src')
   video.load()
   document.querySelector('h2').textContent = track.title
