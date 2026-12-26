@@ -1,5 +1,7 @@
 # Star Badges
 
+![Star Badges by brunnojob — Explore GitHub stars, achievements and contribution calendars](media/social-preview.png)
+
 [Watch both demos online](https://brunnojob.github.io/Star-badges/) or run the guide locally with Git, Bash, sha256sum and Python 3.
 
 ## Quick start
