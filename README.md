@@ -1,6 +1,6 @@
 # Star Badges
 
-**[Open the interactive guide ↗](https://brunnojob.github.io/Star-badges/)** · [![Pages](https://github.com/brunnojob/Star-badges/actions/workflows/pages.yml/badge.svg?branch=main)](https://github.com/brunnojob/Star-badges/actions/workflows/pages.yml)
+**[Open the interactive guide](https://brunnojob.github.io/Star-badges/)** · [![Pages](https://github.com/brunnojob/Star-badges/actions/workflows/pages.yml/badge.svg?branch=main)](https://github.com/brunnojob/Star-badges/actions/workflows/pages.yml)
 
 What changes on GitHub when you add a star or preview a contribution calendar? Select a 3D preview to watch the demo. Both videos have English captions and play without sound.
 
