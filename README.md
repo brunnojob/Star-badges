@@ -1,46 +1,37 @@
 # Star Badges
 
-[![GitHub Pages deployment](https://github.com/brunnojob/Star-badges/actions/workflows/pages.yml/badge.svg?branch=main)](https://github.com/brunnojob/Star-badges/actions/workflows/pages.yml)
+**[Open the interactive guide ↗](https://brunnojob.github.io/Star-badges/)** · [![Pages](https://github.com/brunnojob/Star-badges/actions/workflows/pages.yml/badge.svg?branch=main)](https://github.com/brunnojob/Star-badges/actions/workflows/pages.yml)
 
-Watch Starstruck Automation star a repository, then use the Freebadges walkthrough to explore achievement goals and preview a contribution calendar. You can watch both demos without signing in.
+What changes on GitHub when you add a star or preview a contribution calendar? Select a 3D preview to watch the demo. Both videos have English captions and play without sound.
 
-[Open the interactive guide](https://brunnojob.github.io/Star-badges/) or select either 3D preview below to watch the full walkthrough. Both videos run at **2× speed** with **English captions** and **no audio**.
+| [Starstruck Automation · 57 sec](https://brunnojob.github.io/Star-badges/#github) | [Freebadges · 24 sec](https://brunnojob.github.io/Star-badges/#freebadges) |
+| :--- | :--- |
+| [![Play the repository star demo with a rotating 3D star](media/github.gif)](https://brunnojob.github.io/Star-badges/#github) | [![Play the Freebadges demo with a 3D contribution chart](media/freebadges.gif)](https://brunnojob.github.io/Star-badges/#freebadges) |
+| Find a profile, choose a repository and watch its star count change. | Check achievement goals, select dates and preview the contribution grid before publishing. |
+| [MP4](media/github.mp4) · [Subtitles](media/github.srt) · [YouTube](https://youtu.be/HO9yWUpa81U?si=8dmF1e_5L-iOmQgF) | [MP4](media/freebadges.mp4) · [Subtitles](media/freebadges.srt) · [Source](https://github.com/brunnojob/freebadges-contribution-) |
 
-## Starstruck Automation
+<details>
+<summary><strong>Jump to a moment in the recordings</strong></summary>
 
-[![A rotating 3D star illustrates three steps in the recording. Find a profile, select a repository, and add a star.](media/github.gif)](https://brunnojob.github.io/Star-badges/#github)
+- **Starstruck** — [00:29 Find the profile](https://brunnojob.github.io/Star-badges/media/github.mp4#t=29) · [00:45 Star the repository](https://brunnojob.github.io/Star-badges/media/github.mp4#t=45)
+- **Freebadges** — [00:04 Compare goals](https://brunnojob.github.io/Star-badges/media/freebadges.mp4#t=4) · [00:12 Choose dates](https://brunnojob.github.io/Star-badges/media/freebadges.mp4#t=12) · [00:16 Preview the grid](https://brunnojob.github.io/Star-badges/media/freebadges.mp4#t=16)
 
-[Watch the full demo (57 seconds)](https://brunnojob.github.io/Star-badges/#github) · [Watch on YouTube](https://youtu.be/HO9yWUpa81U?si=8dmF1e_5L-iOmQgF) · [MP4](media/github.mp4) · [English subtitles](media/github.srt)
+</details>
 
-The recording starts with account verification and a sample project. At **00:29**, the tool searches for the target profile. At **00:45**, it stars the selected repository. The star counts toward the receiving project’s total. GitHub decides when to award the Starstruck achievement.
+<details>
+<summary><strong>Does watching a demo change my account?</strong></summary>
 
-**[Sponsor me on GitHub](https://github.com/sponsors/brunnojob) at any amount to automatically unlock Starstruck Automation and several other tools I’ve built.**
+No. The guide plays recordings. GitHub decides when to award Starstruck. The Freebadges demo stops at the preview. Publishing from the app creates synthetic commits in the selected repository. Read the [Freebadges guide](https://brunnojob.github.io/freebadges-contribution-/guide/) first.
 
-## Freebadges & Contributions
+</details>
 
-[![An animated 3D contribution chart accompanies the Freebadges recording as it compares goals, selects dates, and previews commits.](media/freebadges.gif)](https://brunnojob.github.io/Star-badges/#freebadges)
-
-[Watch the full demo (24 seconds)](https://brunnojob.github.io/Star-badges/#freebadges) · [View the Freebadges repository](https://github.com/brunnojob/freebadges-contribution-) · [MP4](media/freebadges.mp4) · [English subtitles](media/freebadges.srt)
-
-Freebadges brings achievement guides, automation settings, and a contribution calendar together in one app.
-
-| Time | What to look for |
-| --- | --- |
-| 00:00 | The connection screen shows which accounts the automation uses. |
-| 00:04 | Compare achievement requirements and check progress toward the next Starstruck level. |
-| 00:12 | Choose a date range and the number of commits to distribute. |
-| 00:16 | Inspect the calendar before publishing. Darker and lighter cells show how activity varies by day. |
-
-The demo stops at the preview. Publishing from the [Freebadges app](https://brunnojob.github.io/freebadges-contribution-/) creates synthetic commits in the selected repository. Review the [project guide](https://brunnojob.github.io/freebadges-contribution-/guide/) before running a workflow.
-
-## About me
-
-I’m [Brunno Silveira](https://brunnojob.tech/), a senior full-stack developer in Rio de Janeiro. My background in industrial automation taught me to ask one question before running a tool. **What will it change?** These demos show which actions affect a repository and which stay in preview.
-
-**Topics** · [github-achievements](https://github.com/topics/github-achievements) · [starstruck](https://github.com/topics/starstruck) · [github-stars](https://github.com/topics/github-stars) · [contribution-graph](https://github.com/topics/contribution-graph) · [github-pages](https://github.com/topics/github-pages) · [interactive-guide](https://github.com/topics/interactive-guide)
-
-## Run the guide locally
+<details>
+<summary><strong>Run locally and view credits</strong></summary>
 
 Run `python3 -m http.server 8000` from the repository root and open `http://localhost:8000`. The guide plays local recordings without requesting credentials or changing your GitHub account.
 
 The Freebadges walkthrough features the [original project](https://github.com/brunnojob/freebadges-contribution-) under its [MIT license](media/LICENSE-freebadges.txt).
+
+</details>
+
+[Support the project and unlock Starstruck Automation](https://github.com/sponsors/brunnojob)
