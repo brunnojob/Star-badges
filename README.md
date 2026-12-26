@@ -1,6 +1,8 @@
 # Star Badges
 
-Watch a repository get a star in the demo, then explore achievement goals and preview a contribution calendar in Freebadges.
+[![GitHub Pages deployment](https://github.com/brunnojob/Star-badges/actions/workflows/pages.yml/badge.svg?branch=main)](https://github.com/brunnojob/Star-badges/actions/workflows/pages.yml)
+
+Watch Starstruck Automation star a repository, then use the Freebadges walkthrough to explore achievement goals and preview a contribution calendar. You can watch both demos without signing in.
 
 [Open the interactive guide](https://brunnojob.github.io/Star-badges/) or select either 3D preview below to watch the full walkthrough. Both videos run at **2× speed** with **English captions** and **no audio**.
 
@@ -33,7 +35,9 @@ The demo stops at the preview. Publishing from the [Freebadges app](https://brun
 
 ## About me
 
-I’m [Brunno Silveira](https://brunnojob.tech/), a senior full-stack developer based in Rio de Janeiro. I built this guide so you can see what each tool changes before you connect your GitHub account.
+I’m [Brunno Silveira](https://brunnojob.tech/), a senior full-stack developer in Rio de Janeiro. My background in industrial automation taught me to ask one question before running a tool. **What will it change?** These demos show which actions affect a repository and which stay in preview.
+
+**Topics** · [github-achievements](https://github.com/topics/github-achievements) · [starstruck](https://github.com/topics/starstruck) · [github-stars](https://github.com/topics/github-stars) · [contribution-graph](https://github.com/topics/contribution-graph) · [github-pages](https://github.com/topics/github-pages) · [interactive-guide](https://github.com/topics/interactive-guide)
 
 ## Run the guide locally
 
