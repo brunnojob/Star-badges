@@ -44,7 +44,7 @@ The Freebadges walkthrough features the [original project](https://github.com/br
 
 ## 🔗 Useful Links
 
-- [Your Starred Repositories](https://github.com/stars)
-- [Explore GitHub](https://github.com/explore)
-- [GitHub Trending](https://github.com/trending)
-- [GitHub Documentation](https://docs.github.com/)
+- [All Open-Source](https://brunnodev.store/#community)
+- [brunnodeveloper](https://github.com/brunnnodeveloper)
+- [Brazillian Services](https://brunnojob.tech/)
+- [Youtube](https://www.youtube.com/@brunnojob)
