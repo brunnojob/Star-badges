@@ -1,6 +1,6 @@
 # Star Badges
 
-See how Starstruck Automation stars a repository and how Freebadges helps you track GitHub achievements and preview a contribution calendar.
+Watch a repository get a star in the demo, then explore achievement goals and preview a contribution calendar in Freebadges.
 
 [Open the interactive guide](https://brunnojob.github.io/Star-badges/) or select either 3D preview below to watch the full walkthrough. Both videos run at **2× speed** with **English captions** and **no audio**.
 
@@ -30,6 +30,10 @@ Freebadges brings achievement guides, automation settings, and a contribution ca
 | 00:16 | Inspect the calendar before publishing. Darker and lighter cells show how activity varies by day. |
 
 The demo stops at the preview. Publishing from the [Freebadges app](https://brunnojob.github.io/freebadges-contribution-/) creates synthetic commits in the selected repository. Review the [project guide](https://brunnojob.github.io/freebadges-contribution-/guide/) before running a workflow.
+
+## About me
+
+I’m [Brunno Silveira](https://brunnojob.tech/), a senior full-stack developer based in Rio de Janeiro. I built this guide so you can see what each tool changes before you connect your GitHub account.
 
 ## Run the guide locally
 
