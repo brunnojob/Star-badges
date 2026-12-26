@@ -1,13 +1,13 @@
-# Star Badges ⭐
-
-## Quick start
+# Star Badges
 
 [Watch both demos online](https://brunnojob.github.io/Star-badges/) or run the guide locally with Git, Bash, sha256sum and Python 3.
 
+## Quick start
+
 ```bash
-git clone --depth 1 https://github.com/brunnojob/Star-badges.git &&
-cd Star-badges &&
-bash assemble-video.sh &&
+git clone https://github.com/brunnojob/Star-badges.git
+cd Star-badges
+bash assemble-video.sh
 python3 -m http.server 8765 --bind 127.0.0.1
 ```
 
@@ -55,7 +55,7 @@ The Freebadges walkthrough features the [original project](https://github.com/br
 
 [Support the project and unlock Starstruck Automation](https://github.com/sponsors/brunnojob)
 
-## 🔗 Useful Links
+## Useful Links
 
 - [All Open-Source](https://brunnodev.store/#community)
 - [brunnodeveloper](https://github.com/brunnnodeveloper)
