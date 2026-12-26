@@ -6,7 +6,7 @@
 2. Click the Star button in the upper-right corner.
 3. Access your starred repositories from your GitHub profile.
 
-**[Open the interactive guide](https://brunnojob.github.io/Star-badges/)** · [![Pages](https://github.com/brunnojob/Star-badges/actions/workflows/pages.yml/badge.svg?branch=main)](https://github.com/brunnojob/Star-badges/actions/workflows/pages.yml)
+**[Open the interactive guide here ](https://brunnojob.github.io/Star-badges/)** · [![Pages](https://github.com/brunnojob/Star-badges/actions/workflows/pages.yml/badge.svg?branch=main)](https://github.com/brunnojob/Star-badges/actions/workflows/pages.yml)
 
 What changes on GitHub when you add a star or preview a contribution calendar? Select a 3D preview to watch the demo. Both videos have English captions and play without sound.
 
@@ -41,3 +41,10 @@ The Freebadges walkthrough features the [original project](https://github.com/br
 </details>
 
 [Support the project and unlock Starstruck Automation](https://github.com/sponsors/brunnojob)
+
+## 🔗 Useful Links
+
+- [Your Starred Repositories](https://github.com/stars)
+- [Explore GitHub](https://github.com/explore)
+- [GitHub Trending](https://github.com/trending)
+- [GitHub Documentation](https://docs.github.com/)
