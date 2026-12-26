@@ -26,6 +26,7 @@ jobs:
       - uses: actions/configure-pages@v5
       - name: Assemble the guide
         run: |
+          bash assemble-video.sh
           mkdir _site
           cp -r index.html style.css guide.js media LICENSE _site/
       - uses: actions/upload-pages-artifact@v3
